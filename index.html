@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>SpinfoSecurity | OT/ICS Cybersecurity Tools in PowerShell and Bash</title>
-  <meta name="description" content="Open-source OT/ICS security portfolio: free PowerShell and Bash scanners for water utilities, building automation, power grids, and rail SCADA networks.">
+  <meta name="description" content="Open-source OT/ICS security portfolio: unified PowerShell and Bash OT/ICS scanners for water, energy, building automation, and rail SCADA networks.">
   <meta name="robots" content="index,follow">
   <link rel="canonical" href="https://spinfosecurity.github.io/">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -56,28 +56,22 @@
     </section>
 
     <section class="section" id="projects">
-      <h2>Featured projects</h2>
-      <p class="lede">Four sector-specific scanners. Same idea: authorized subnet review, protocol exposure, severity-ranked reports. No exploit payloads.</p>
+      <h2>Featured project</h2>
+      <p class="lede">One monorepo, four sector scanners. Same idea: authorized subnet review, protocol exposure, severity-ranked JSON reports. No exploit payloads.</p>
       <div class="grid">
         <article class="card">
-          <p class="meta">Water / wastewater · PowerShell + Bash</p>
-          <h3><a href="/projects/water-utility-protector/">Water Utility Protector</a></h3>
-          <p>OT/SCADA exposure discovery for water and wastewater utilities, aligned with CISA Alert AA26-097A. Looks for exposed PLCs, HMIs, and remote access on authorized networks.</p>
+          <p class="meta">Critical infrastructure · PowerShell + Bash</p>
+          <h3><a href="/projects/ics-ot-protector/">ICS OT Protector</a></h3>
+          <p>Unified OT/SCADA portfolio for water, energy, building automation, and rail. Sector scanners share config, CI, and defensive reporting — clone once, pick a sector.</p>
         </article>
         <article class="card">
-          <p class="meta">Building automation · BACnet / BMS</p>
-          <h3><a href="/projects/bas-guardian/">BAS-Guardian</a></h3>
-          <p>Building automation and HVAC security scanner for BACnet, BMS controllers, and vendor-specific exposure, including high-severity ICS advisories.</p>
-        </article>
-        <article class="card">
-          <p class="meta">Power grid · NERC CIP-aware</p>
-          <h3><a href="/projects/energy-grid-protector/">Energy-Grid-Protector</a></h3>
-          <p>Substation and transmission OT/SCADA review for DNP3, IEC 61850, Modbus, and vendor platforms used in electric utilities.</p>
-        </article>
-        <article class="card">
-          <p class="meta">Rail / transit · CVE-2025-1727</p>
-          <h3><a href="/projects/rail-ot-protector/">Rail-OT-Protector</a></h3>
-          <p>Rail and transit OT scanner for remote access, ICS protocols, legacy RailSafe APIs, and EOT/HOT linking exposure.</p>
+          <p class="meta">Sectors inside the monorepo</p>
+          <h3>Water · Energy · BAS · Rail</h3>
+          <p><a href="https://github.com/spinfosecurity/ics-ot-protector/tree/main/scanners/water">Water</a> ·
+             <a href="https://github.com/spinfosecurity/ics-ot-protector/tree/main/scanners/energy-grid">Energy</a> ·
+             <a href="https://github.com/spinfosecurity/ics-ot-protector/tree/main/scanners/bas">BAS</a> ·
+             <a href="https://github.com/spinfosecurity/ics-ot-protector/tree/main/scanners/rail">Rail</a>.
+             Standalone repos are archived; use the monorepo.</p>
         </article>
       </div>
     </section>

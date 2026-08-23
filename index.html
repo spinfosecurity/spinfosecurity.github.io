@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>OT/ICS Cybersecurity Portfolio | PowerShell &amp; Bash Automation | SpinfoSecurity</title>
-  <meta name="description" content="SpinfoSecurity builds open-source OT/ICS and SCADA exposure-discovery tools in PowerShell and Bash. Water, energy, BACnet/BMS, and rail scanners with JSON reports—authorized defensive use only. Open to OT security and security automation roles.">
+  <meta name="description" content="SpinfoSecurity builds open-source OT/ICS and SCADA exposure-discovery tools in PowerShell and Bash, plus a defensive Nmap howto for Modbus, EtherNet/IP, S7, DNP3, and BACnet. Authorized use only. Open to OT security and security automation roles.">
   <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
   <meta name="author" content="SpinfoSecurity">
-  <meta name="keywords" content="OT security, ICS security, SCADA security, OT cybersecurity portfolio, PowerShell security automation, Bash ICS scanner, critical infrastructure cybersecurity, exposure discovery, CISA ICS, Modbus, DNP3, BACnet, security engineer portfolio">
+  <meta name="keywords" content="OT security, ICS security, SCADA security, Nmap ICS, Nmap OT, OT cybersecurity portfolio, PowerShell security automation, Bash ICS scanner, critical infrastructure cybersecurity, exposure discovery, CISA ICS, Modbus, DNP3, BACnet, EtherNet/IP, security engineer portfolio">
   <link rel="canonical" href="https://spinfosecurity.github.io/">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <meta name="theme-color" content="#0c6f74">
@@ -15,13 +15,13 @@
   <meta property="og:locale" content="en_US">
   <meta property="og:site_name" content="SpinfoSecurity">
   <meta property="og:title" content="OT/ICS Cybersecurity Portfolio | SpinfoSecurity">
-  <meta property="og:description" content="Defensive OT/ICS exposure-discovery tools in PowerShell and Bash. Public code, CI tests, and JSON reports for water, energy, BAS, and rail.">
+  <meta property="og:description" content="Defensive OT/ICS exposure-discovery tools in PowerShell and Bash, plus an authorized Nmap ICS/OT howto. Public code employers can review.">
   <meta property="og:url" content="https://spinfosecurity.github.io/">
   <meta property="og:image" content="https://spinfosecurity.github.io/og-image.svg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://spinfosecurity.github.io/og-image.svg">
   <meta name="twitter:title" content="OT/ICS Cybersecurity Portfolio | SpinfoSecurity">
-  <meta name="twitter:description" content="Open-source defensive OT/ICS scanners in PowerShell and Bash. Seeking OT security and security automation roles.">
+  <meta name="twitter:description" content="Open-source defensive OT/ICS scanners and a Nmap ICS/OT howto. Seeking OT security and security automation roles.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=IBM+Plex+Mono:wght@500;600&family=Source+Sans+3:wght@450;600;700&display=swap" rel="stylesheet">
@@ -49,6 +49,8 @@
           "Modbus TCP",
           "DNP3",
           "BACnet",
+          "Nmap",
+          "EtherNet/IP",
           "Security automation"
         ],
         "seeks": {
@@ -95,6 +97,14 @@
           },
           {
             "@type": "Question",
+            "name": "What is Nmap for ICS/OT Security?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "An open-source SpinfoSecurity howto for installing Nmap and using it for authorized ICS/OT exposure discovery—safe timing, industrial ports, identity-oriented NSE for protocols such as Modbus and EtherNet/IP, and remediation-oriented reporting. It does not include exploit payloads."
+            }
+          },
+          {
+            "@type": "Question",
             "name": "What roles is SpinfoSecurity targeting?",
             "acceptedAnswer": {
               "@type": "Answer",
@@ -127,11 +137,12 @@
     <section class="hero" aria-labelledby="hero-heading">
       <p class="kicker">Open to OT/ICS cybersecurity roles</p>
       <h1 id="hero-heading" class="hero-title">OT/ICS cybersecurity automation you can review in public code</h1>
-      <p class="lede">I build authorization-only exposure-discovery tools in PowerShell and Bash. Teams use them to find reachable industrial services—Modbus, DNP3, BACnet, remote access, and sector-specific ports—before attackers do.</p>
+      <p class="lede">I build authorization-only exposure-discovery tools in PowerShell and Bash, and document OT-safe Nmap methods for industrial protocols. Teams use them to find reachable services—Modbus, DNP3, BACnet, EtherNet/IP, remote access, and sector-specific ports—before attackers do.</p>
       <div class="actions">
         <a class="btn" href="https://github.com/spinfosecurity/ics-ot-protector">View ICS OT Protector</a>
         <a class="btn btn-ghost" href="/projects/ics-ot-protector/">Project overview</a>
         <a class="btn btn-ghost" href="https://github.com/spinfosecurity/ics-ot-protector/blob/main/docs/for-employers.md">For employers</a>
+        <a class="btn btn-ghost" href="/projects/nmap-ot-howto/">Nmap ICS/OT howto</a>
         <a class="btn btn-ghost" href="https://github.com/spinfosecurity">GitHub profile</a>
       </div>
     </section>
@@ -142,6 +153,7 @@
         <li><strong>Focus:</strong> defensive OT/ICS exposure discovery for authorized networks</li>
         <li><strong>Stack:</strong> PowerShell 5.1+, pwsh, Bash, GitHub Actions CI</li>
         <li><strong>Flagship:</strong> <a href="/projects/ics-ot-protector/">ICS OT Protector</a> — four critical-infrastructure sectors in one monorepo</li>
+        <li><strong>Also:</strong> <a href="/projects/nmap-ot-howto/">Nmap for ICS/OT Security</a> — authorized discovery howto (Modbus, ENIP, S7, DNP3, BACnet)</li>
         <li><strong>Output:</strong> JSON reports with severity labels, remediation metadata, and offline review CLI</li>
       </ul>
     </aside>
@@ -198,6 +210,44 @@
       </ul>
     </section>
 
+
+    <section class="section" id="nmap" aria-labelledby="nmap-heading">
+      <h2 id="nmap-heading">Also: Nmap for ICS/OT Security</h2>
+      <p class="section-intro">A documentation repo hiring managers can skim in minutes—setup, OT-safe defaults, protocol commands, and an example engagement walkthrough. Complements the scanner monorepo.</p>
+
+      <article class="feature">
+        <p class="feature-meta">MIT license · Nmap howto · defensive discovery</p>
+        <h3><a href="/projects/nmap-ot-howto/">Nmap for ICS/OT Security</a></h3>
+        <p>Install Nmap, apply OT-safe timing, discover common industrial ports, identify protocols with discovery-oriented NSE, and turn reachability into segmentation and hardening notes. No exploit payloads, credential attacks, or DoS recipes.</p>
+        <ul class="sector-list">
+          <li>
+            <a href="https://github.com/spinfosecurity/nmap-ot-howto#2-first-engagement-walkthrough">
+              First engagement walkthrough
+              <span>Example 10.255.10.0/24 narrative from scope to report</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/spinfosecurity/nmap-ot-howto#6-protocol-commands">
+              Protocol command table
+              <span>Modbus, EtherNet/IP, S7, OMRON, Fox, IEC 104, BACnet, DNP3</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/spinfosecurity/nmap-ot-howto/blob/main/FOR-EMPLOYERS.md">
+              For employers
+              <span>Five-minute review map and portfolio bullets</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/spinfosecurity/nmap-ot-howto">
+              Source on GitHub
+              <span>github.com/spinfosecurity/nmap-ot-howto</span>
+            </a>
+          </li>
+        </ul>
+      </article>
+    </section>
+
     <section class="section" id="skills" aria-labelledby="skills-heading">
       <h2 id="skills-heading">Skills demonstrated in code</h2>
       <p class="section-intro">Keywords recruiters and hiring managers search for—tied to what the repositories actually do.</p>
@@ -209,7 +259,7 @@
         </div>
         <div>
           <dt>OT / ICS focus</dt>
-          <dd>SCADA exposure review; Modbus, DNP3, BACnet, EtherNet/IP, and IEC-related port awareness; remote-access risk (RDP, VNC, SSH)</dd>
+          <dd>SCADA exposure review; Nmap for ICS/OT; Modbus, DNP3, BACnet, EtherNet/IP, and IEC-related port awareness; remote-access risk (RDP, VNC, SSH)</dd>
         </div>
         <div>
           <dt>Security practice</dt>
@@ -235,6 +285,8 @@
         <li>BACnet security</li>
         <li>DNP3</li>
         <li>Modbus TCP</li>
+        <li>Nmap ICS/OT</li>
+        <li>EtherNet/IP</li>
       </ul>
     </section>
 
@@ -263,7 +315,7 @@
       <ul class="contact-list">
         <li>
           <strong>Portfolio &amp; code review</strong>
-          <p><a href="https://github.com/spinfosecurity/ics-ot-protector/blob/main/docs/for-employers.md">5-minute employer review guide</a> · <a href="https://github.com/spinfosecurity/ics-ot-protector">ICS OT Protector repo</a></p>
+          <p><a href="https://github.com/spinfosecurity/ics-ot-protector/blob/main/docs/for-employers.md">ICS OT Protector — employers</a> · <a href="https://github.com/spinfosecurity/nmap-ot-howto/blob/main/FOR-EMPLOYERS.md">Nmap howto — employers</a></p>
         </li>
         <li>
           <strong>GitHub</strong>
@@ -292,6 +344,10 @@
           <p>Sector catalogs include Modbus TCP, DNP3, BACnet/IP, EtherNet/IP, IEC-related services, and common remote-access ports (RDP, VNC, SSH), with remediation pointers to public CISA/ICS guidance.</p>
         </details>
         <details>
+          <summary>What is Nmap for ICS/OT Security?</summary>
+          <p>An open-source howto for installing Nmap and running authorized ICS/OT exposure discovery with OT-safe timing and identity-oriented NSE. Complements ICS OT Protector. No exploit payloads.</p>
+        </details>
+        <details>
           <summary>What roles is this portfolio aimed at?</summary>
           <p>OT/ICS security, security automation, and analyst roles where scripting and industrial protocol awareness matter. The repos are proof of delivery you can review on GitHub.</p>
         </details>
@@ -303,7 +359,7 @@
       <div class="truth-box">
         <article>
           <h3>Is</h3>
-          <p>Open-source, defensive TCP reachability scanning for authorized networks, with sector-specific port catalogs and remediation pointers.</p>
+          <p>Open-source, defensive TCP reachability scanning and OT-safe Nmap documentation for authorized networks, with sector port catalogs and remediation pointers.</p>
         </article>
         <article>
           <h3>Is not</h3>
@@ -315,7 +371,7 @@
   </main>
 
   <footer class="wrap">
-    <p>© 2026 SpinfoSecurity · <a href="https://github.com/spinfosecurity">GitHub</a> · <a href="/projects/ics-ot-protector/">ICS OT Protector</a> · <a href="/sitemap.xml">Sitemap</a></p>
+    <p>© 2026 SpinfoSecurity · <a href="https://github.com/spinfosecurity">GitHub</a> · <a href="/projects/ics-ot-protector/">ICS OT Protector</a> · <a href="/projects/nmap-ot-howto/">Nmap ICS/OT</a> · <a href="/sitemap.xml">Sitemap</a></p>
   </footer>
 </body>
 </html>

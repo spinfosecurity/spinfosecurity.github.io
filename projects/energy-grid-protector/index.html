@@ -3,53 +3,39 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Energy-Grid-Protector | Power Grid and Substation OT/SCADA Scanner</title>
-  <meta name="description" content="Free PowerShell and Bash scanner for electric utility OT/SCADA networks, substations, DNP3, IEC 61850, and Modbus exposure.">
+  <title>Energy Grid Protector | Power Grid OT/SCADA Scanner</title>
+  <meta name="description" content="CLI OT/SCADA scanner for power grid and substation networks. Part of the ICS OT Protector monorepo.">
   <link rel="canonical" href="https://spinfosecurity.github.io/projects/energy-grid-protector/">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <meta property="og:title" content="Energy-Grid-Protector | Power Grid OT Security Scanner">
-  <meta property="og:description" content="Authorized defensive scanner for substation and transmission OT/SCADA exposure.">
-  <meta property="og:url" content="https://spinfosecurity.github.io/projects/energy-grid-protector/">
   <link rel="stylesheet" href="/styles.css">
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "Energy-Grid-Protector",
-    "applicationCategory": "SecurityApplication",
-    "operatingSystem": "Windows, Linux, macOS",
-    "url": "https://github.com/spinfosecurity/Energy-Grid-Protector",
-    "author": {"@type": "Person", "name": "SpinfoSecurity", "url": "https://spinfosecurity.github.io/"}
-  }
-  </script>
 </head>
 <body>
   <header class="wrap top">
     <a class="brand" href="/">SpinfoSecurity</a>
     <nav class="nav" aria-label="Primary">
       <a href="/">Portfolio</a>
-      <a href="/#projects">Projects</a>
-      <a href="https://github.com/spinfosecurity/Energy-Grid-Protector">Source</a>
+      <a href="/projects/ics-ot-protector/">Monorepo</a>
+      <a href="https://github.com/spinfosecurity/water-utility-protector/tree/main/scanners/energy-grid">Source</a>
     </nav>
   </header>
   <main class="wrap prose">
     <section class="hero">
-      <p class="kicker">Electric utility / substations</p>
-      <h1>Energy-Grid-Protector</h1>
-      <p class="lede">A free OT/SCADA scanner for power-grid and substation networks. It helps authorized utility teams find exposed ICS protocols and remote-access services, with reporting shaped for engineering and security triage.</p>
+      <p class="kicker">Power grid OT · <a href="/projects/ics-ot-protector/">ICS OT Protector</a></p>
+      <h1>Energy Grid Protector</h1>
+      <p class="lede">CLI scanner for authorized substation and transmission OT networks. Checks DNP3, Modbus, IEC protocols, named vendor CVE ports, and remote-access exposure.</p>
       <div class="actions">
-        <a class="btn" href="https://github.com/spinfosecurity/Energy-Grid-Protector">GitHub repository</a>
+        <a class="btn" href="https://github.com/spinfosecurity/water-utility-protector/tree/main/scanners/energy-grid">View in monorepo</a>
       </div>
     </section>
     <section class="section">
       <h2>What it demonstrates</h2>
       <ul>
-        <li>Grid protocol awareness: DNP3, IEC 61850, Modbus, IEC 104</li>
-        <li>NERC CIP-aware framing for internal network monitoring conversations</li>
-        <li>Vendor-oriented notes for common utility platforms</li>
-        <li>JSON/CSV-style reporting patterns for ticketing and review</li>
+        <li>Grid ICS protocols: DNP3, IEC 61850, Modbus, EtherNet/IP</li>
+        <li>Named vendor CVE port checks (Hitachi Energy, ABB, B&amp;R)</li>
+        <li>Fast CVE-only scan mode for maintenance windows</li>
+        <li>JSON reports with scan metadata</li>
       </ul>
-      <p class="notice">Authorized defensive assessment only. Do not scan grid assets without explicit owner permission and operations coordination.</p>
+      <p class="notice">Authorized defensive use only. Coordinate with grid operations before scanning OT networks.</p>
     </section>
   </main>
   <footer class="wrap"><p><a href="/">Back to portfolio</a></p></footer>
